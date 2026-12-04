@@ -3,6 +3,7 @@
 Código-fonte, resultados e gráficos do artigo **"Por que a Árvore Binária de Busca Fica Lenta: Medindo o Custo de Dados Já Ordenados"**, do curso de Ciência da Computação da Universidade Tiradentes (UNIT), Aracaju – SE.
 
 Autor: Júlio César Conceição Gonzaga
+
 Orientador: Prof. Sérgio Roberto Santos Santana
 
 ## Sobre o projeto
